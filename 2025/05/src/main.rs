@@ -1,7 +1,4 @@
-use std::{
-    ops::{RangeBounds, RangeInclusive},
-    str::FromStr,
-};
+use std::{ops::RangeInclusive, str::FromStr};
 
 struct InputData {
     ranges: Vec<RangeInclusive<usize>>,
